@@ -1,0 +1,6 @@
+{
+  "name": "Numerical Art Studio",
+  "description": "Interactive 3D numerical image reconstruction and fluid generative sculpture studio using adaptive 0–9 glyph placement, WebGL relief and volumetric rendering, and GPU-accelerated fluid interaction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
