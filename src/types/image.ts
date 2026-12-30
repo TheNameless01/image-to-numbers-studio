@@ -1,3 +1,7 @@
+import classicalBustUrl from '../assets/images/sample_classical_bust_1798588933336.jpg';
+import profileStudyUrl from '../assets/images/sample_chiaroscuro_portrait_1798588933149.jpg';
+import spiralAtriumUrl from '../assets/images/sample_brutalist_arch_1798588934136.jpg';
+
 export type AnalysisMapType =
   | 'original'
   | 'grayscale'
@@ -72,18 +76,18 @@ export const SAMPLE_PHOTOS: SamplePhotoPreset[] = [
     id: 'classical-bust',
     label: 'Classical Bust',
     subject: 'Marble chiaroscuro study',
-    url: '/src/assets/images/sample_classical_bust_1798588933336.jpg',
+    url: classicalBustUrl,
   },
   {
     id: 'profile-portrait',
     label: 'Profile Study',
     subject: 'Directional key portrait',
-    url: '/src/assets/images/sample_chiaroscuro_portrait_1798588933149.jpg',
+    url: profileStudyUrl,
   },
   {
     id: 'brutalist-atrium',
     label: 'Spiral Atrium',
     subject: 'Concrete architectural light',
-    url: '/src/assets/images/sample_brutalist_arch_1798588934136.jpg',
+    url: spiralAtriumUrl,
   },
 ];
